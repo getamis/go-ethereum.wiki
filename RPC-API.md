@@ -71,7 +71,7 @@ istanbul.getValidatorsAtHash(blockHash)
 `[]string` - The validator address array
 
 ### istanbul.propose
-Propose injects a new authorization candidate that the validator will attempt to push through.
+Propose injects a new authorization candidate that the validator will attempt to push through. If the number of vote is larger than 1/2 of validators to vote in/out, the candidate will be added/removed in validator set.
 
 ```
 istanbul.propose(address, auth)
